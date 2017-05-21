@@ -42,6 +42,11 @@ USB-UART Controller
 
 All other pins can be left floating.
 
+Heres how it looks on the breadboard 
+![](https://i.imgsafe.org/19bf0ccadc.jpg)
+
+![](https://i.imgsafe.org/19c682a907.jpg)
+
 ## Viewing the Serial output..
 (Its worth reading the notes and troubleshooting below before getting to this step.)
 
